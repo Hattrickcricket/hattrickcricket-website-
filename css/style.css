@@ -422,3 +422,105 @@ details[open] { padding-bottom: .4rem; }
 #why .why-card p { font-size: 1.05rem; line-height: 1.6; }
 #why .why-more { margin-top: 2.75rem; }
 #why .why-more-title { font-size: 1.55rem; }
+/* Bigger screenshots in "How it works" */
+#how-it-works .container { width: min(100% - 2.5rem, 1240px); }
+@media (min-width: 860px) {
+  .feature-rows.compact .feature-row { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 3rem; }
+}
+.feature-rows.compact .shots img.phone { width: min(280px, 48%); }
+.feature-rows.compact .shots img.watch { width: min(270px, 48%); }
+.feature-rows.compact .shots.three { gap: clamp(.5rem, 2vw, 1.25rem); }
+.feature-rows.compact .shots.three img.phone, .feature-rows.compact .shots.three img.watch { width: min(230px, 32%); }
+@media (max-width: 600px) {
+  .feature-rows.compact .shots.three { flex-wrap: wrap; row-gap: 1rem; }
+  .feature-rows.compact .shots.three img.phone, .feature-rows.compact .shots.three img.watch { width: 46%; }
+}
+
+/* Rows with three screenshots: text on top, screenshots full width below */
+.feature-rows.compact .feature-row.wide { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+.feature-rows.compact .feature-row.wide .feature-text { order: 0; max-width: 760px; }
+.feature-rows.compact .feature-row.wide .shots.three { gap: clamp(.75rem, 3vw, 2.5rem); }
+.feature-rows.compact .feature-row.wide .shots.three img.phone,
+.feature-rows.compact .feature-row.wide .shots.three img.watch { width: min(320px, 31%); }
+@media (max-width: 600px) {
+  .feature-rows.compact .feature-row.wide .shots.three img.phone,
+  .feature-rows.compact .feature-row.wide .shots.three img.watch { width: 46%; }
+}
+/* One standard size for every phone and watch screenshot in How it works */
+#how-it-works .shots img.phone,
+#how-it-works .shots img.watch { width: 260px; max-width: 48%; }
+#how-it-works .feature-row.wide .shots img.phone,
+#how-it-works .feature-row.wide .shots img.watch { width: 260px; max-width: 31%; }
+#how-it-works .shots img.phone { border-radius: 24px; }
+@media (max-width: 600px) {
+  #how-it-works .shots img.phone, #how-it-works .shots img.watch,
+  #how-it-works .feature-row.wide .shots img.phone, #how-it-works .feature-row.wide .shots img.watch { width: 46%; max-width: 46%; }
+}
+@media (min-width: 860px) {
+  .feature-rows.compact .feature-row:nth-child(even):not(.wide) { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+}
+/* Standard size 240px; three-screenshot rows sit beside the text on wide screens */
+#how-it-works .shots img.phone, #how-it-works .shots img.watch { width: 240px; }
+#how-it-works .feature-row.wide .shots img.phone, #how-it-works .feature-row.wide .shots img.watch { width: 240px; }
+@media (min-width: 1100px) {
+  #how-it-works .feature-row.wide { grid-template-columns: minmax(0, 1fr) auto; gap: 2.5rem; }
+  #how-it-works .feature-row.wide:nth-child(even) { grid-template-columns: auto minmax(0, 1fr); }
+  #how-it-works .feature-row.wide:nth-child(even) .feature-text { order: 2; }
+  #how-it-works .feature-row.wide .shots.three { gap: 16px; }
+  #how-it-works .feature-row.wide .shots img.phone, #how-it-works .feature-row.wide .shots img.watch { max-width: none; }
+}
+/* Use more of wide screens in How it works: wider section, screenshots grow with the window */
+#how-it-works .container { width: min(100% - 2.5rem, 1440px); }
+#how-it-works .shots img.phone, #how-it-works .shots img.watch,
+#how-it-works .feature-row.wide .shots img.phone, #how-it-works .feature-row.wide .shots img.watch { width: clamp(220px, 19vw, 300px); }
+@media (min-width: 1100px) {
+  #how-it-works .feature-row.wide .shots.three { gap: clamp(16px, 1.5vw, 28px); }
+}
+@media (max-width: 600px) {
+  #how-it-works .shots img.phone, #how-it-works .shots img.watch,
+  #how-it-works .feature-row.wide .shots img.phone, #how-it-works .feature-row.wide .shots img.watch { width: 46%; max-width: 46%; }
+}
+#how-it-works .container { width: min(100% - 2.5rem, 1600px); }
+@media (min-width: 601px) {
+  #how-it-works .shots img.phone, #how-it-works .shots img.watch,
+  #how-it-works .feature-row.wide .shots img.phone, #how-it-works .feature-row.wide .shots img.watch { width: clamp(220px, 19vw, 340px); }
+}
+/* Bigger hero phone and watch */
+.hero .container { width: min(100% - 2.5rem, 1280px); }
+@media (min-width: 900px) { .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.device-phone { width: min(330px, 58%); }
+.device-watch { width: min(250px, 40%); }
+
+/* ===== One shared page width and spacing, so every section lines up ===== */
+:root { --max: 1400px; }
+.container,
+.hero .container,
+#how-it-works .container,
+.container.research-brief { width: min(100% - 2.5rem, var(--max)); }
+.research-brief { max-width: none; }
+.research-brief > * { max-width: 760px; }
+.video-frame { max-width: 1120px; }
+section, .hero, #why { padding-block: clamp(4rem, 7vw, 6rem); }
+section[style*="padding-top:0"] { padding-top: 0; }
+.section-head { margin-bottom: clamp(2rem, 4vw, 3rem); }
+.feature-rows, .feature-rows.compact { padding-block: 0; }
+
+/* ===== Larger text on laptops and big screens (phones unchanged) ===== */
+h2 { font-size: clamp(1.75rem, 4.5vw, 3rem); }
+#how-it-works .feature-text h3 { font-size: clamp(1.4rem, 1rem + 1.4vw, 2.25rem); line-height: 1.12; }
+#how-it-works .feature-text p,
+#how-it-works .feature-text li { font-size: clamp(1.0625rem, .85rem + .5vw, 1.25rem); }
+.why-card p { font-size: clamp(1.05rem, .9rem + .3vw, 1.125rem); }
+.hero-lede,
+.section-head p,
+.research-brief p { font-size: clamp(1.15rem, .95rem + .35vw, 1.25rem); }
+.hero-lede { max-width: 38rem; }
+#why .why-card p { font-size: clamp(1.05rem, .9rem + .3vw, 1.125rem); }
+@media (min-width: 601px) {
+  #how-it-works .shots img.phone, #how-it-works .shots img.watch,
+  #how-it-works .feature-row.wide .shots img.phone, #how-it-works .feature-row.wide .shots img.watch { width: clamp(220px, 19vw, 300px); }
+}
+@media (min-width: 1100px) { #how-it-works .feature-row.wide .shots.three { gap: clamp(16px, 1.4vw, 24px); } }
+.faq-list { margin: 0 0 1rem; padding-left: 1.2rem; color: var(--muted); }
+.faq-list li { margin-bottom: .4rem; }
+.faq-list strong { color: var(--text); }
