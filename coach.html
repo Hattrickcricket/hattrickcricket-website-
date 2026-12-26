@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,600;0,700;0,800;0,900;1,800;1,900&amp;display=swap">
-  <link rel="stylesheet" href="css/style.css?v=20261226f">
+  <link rel="stylesheet" href="css/style.css?v=20261226g">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -84,12 +84,8 @@
             <button type="button" data-i="2" aria-label="Show: plan every bowler&#39;s season" aria-pressed="false"></button>
           </div>
           <div class="coach-progress" aria-hidden="true"><i></i></div>
-
-          <div class="hero-actions">
-            <a class="btn btn-ghost" href="#how-it-works">See how it works</a>
-          </div>
           <!-- Store badges: wrap each <img> in <a href="YOUR-STORE-LINK"> once the Hat-trick Coach listings are live -->
-          <div class="store-badges">
+          <div class="store-badges store-badges-top">
             <img src="images/badge-app-store.svg" width="150" height="50" alt="Download Hat-trick Coach on the App Store">
             <img src="images/badge-google-play.png" width="168" height="50" alt="Get Hat-trick Coach on Google Play">
           </div>
@@ -122,6 +118,11 @@
             <img class="frame" src="images/coach-injury.jpg" width="500" height="1087" alt="" decoding="async">
           </div>
         </div>
+
+        <div class="store-badges store-badges-below">
+          <img src="images/badge-app-store.svg" width="150" height="50" alt="Download Hat-trick Coach on the App Store">
+          <img src="images/badge-google-play.png" width="168" height="50" alt="Get Hat-trick Coach on Google Play">
+          </div>
       </div>
       <script>
       (function () {
@@ -322,9 +323,26 @@
     </section>
     
 
+    <!-- ===== Research ===== -->
+    <section id="research" aria-labelledby="research-title">
+      <div class="container research-brief">
+        <span class="eyebrow">Built on research</span>
+        <h2 id="research-title">From the lab to the nets</h2>
+        <p>Hat-trick Coach is built on the same research as Hat-trick: nearly ten years in the making and backed by five peer-reviewed research papers. Its AI models were trained on data from international, club and junior bowlers. It's always improving, and it's here to keep your bowlers on the field and bowling at their best.</p>
+        <h3 class="refs-title">References</h3>
+        <ol class="refs">
+            <li>McGrath, J. W., Neville, J., Stewart, T., &amp; Cronin, J. (2019). Cricket fast bowling detection in a training setting using an inertial measurement unit and machine learning. <em>Journal of Sports Sciences, 37</em>(11), 1220–1226. <a href="https://doi.org/10.1080/02640414.2018.1553270">https://doi.org/10.1080/02640414.2018.1553270</a></li>
+            <li>McGrath, J., Neville, J., Stewart, T., Clinning, H., &amp; Cronin, J. (2021). Can an inertial measurement unit (IMU) in combination with machine learning measure fast bowling speed and perceived intensity in cricket? <em>Journal of Sports Sciences, 39</em>(12), 1402–1409. <a href="https://doi.org/10.1080/02640414.2021.1876312">https://doi.org/10.1080/02640414.2021.1876312</a></li>
+            <li>McGrath, J. W., Neville, J., Stewart, T., Clinning, H., Thomas, B., &amp; Cronin, J. (2022). Quantifying cricket fast bowling volume, speed and perceived intensity zone using an Apple Watch and machine learning. <em>Journal of Sports Sciences, 40</em>(3), 323–330. <a href="https://doi.org/10.1080/02640414.2021.1993640">https://doi.org/10.1080/02640414.2021.1993640</a></li>
+            <li>McGrath, J. W., Neville, J., Stewart, T., Lamb, M., Alway, P., King, M., &amp; Cronin, J. (2022). The relationship between bowling intensity and ground reaction force in cricket pace bowlers. <em>Journal of Sports Sciences, 40</em>(14), 1602–1608. <a href="https://doi.org/10.1080/02640414.2022.2094561">https://doi.org/10.1080/02640414.2022.2094561</a></li>
+            <li>McGrath, J. W., Neville, J., Stewart, T., Lamb, M., Alway, P., King, M., &amp; Cronin, J. (2025). Can an inertial measurement unit, combined with machine learning, accurately measure ground reaction forces in cricket fast bowling? <em>Sports Biomechanics, 24</em>(11), 3205–3217. <a href="https://doi.org/10.1080/14763141.2023.2275251">https://doi.org/10.1080/14763141.2023.2275251</a></li>
+        </ol>
+      </div>
+    </section>
+
     <section style="padding-top:0">
       <div class="container">
-        <p class="disclaimer">Ball speed, effort and landing force are estimates. Workload guidance is guidance only, not medical advice. For more information on accuracy, please see the <a href="coach-support.html#faq">FAQ</a>.</p>
+        <p class="disclaimer">Ball speed, effort and landing force are estimates. Workload guidance is guidance only. For more information on accuracy, please see the <a href="coach-support.html#faq">FAQ</a>.</p>
       </div>
     </section>
   </main>

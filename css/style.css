@@ -863,3 +863,12 @@ a.brand-word:hover, a.brand-word:focus-visible { text-decoration: underline; tex
 /* Coach page: bigger phones in How it works */
 #how-it-works.coach-how .feature-row .shots img.phone { width: min(330px, 47%); max-width: none; border-radius: 30px; }
 #how-it-works.coach-how .feature-row .shots img.phone:only-child { width: min(340px, 80%); }
+/* Store badges: beside the text on wide screens, below the demo on phones */
+.store-badges-below { display: none; }
+@media (max-width: 899px) {
+  .store-badges-top { display: none; }
+  .hero .store-badges-below { display: flex; justify-content: center; margin-top: 0; }
+}
+/* Coach word sits a little closer to the logo */
+.hero .coach-hero-logo .coach-word { margin-left: -.5em; }
+@media (max-width: 600px) { .hero .coach-hero-logo .coach-word { margin-left: -.55em; } }
