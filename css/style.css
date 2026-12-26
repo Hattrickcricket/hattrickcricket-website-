@@ -897,3 +897,4 @@ html, body { overflow-x: clip; }
   .req-table { table-layout: fixed; width: 100%; }
   .req-table th, .req-table td { overflow-wrap: anywhere; }
 }
+@media (max-width: 899px) { .coach-phones .phone-stack { width: var(--phone-w, min(250px, 64%)); } }
