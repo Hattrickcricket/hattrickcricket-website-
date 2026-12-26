@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,600;0,700;0,800;0,900;1,800;1,900&amp;display=swap">
-  <link rel="stylesheet" href="css/style.css?v=20261226k">
+  <link rel="stylesheet" href="css/style.css?v=20261227">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -200,11 +200,11 @@
         function fitPhone() {
           if (window.innerWidth > 899) { wrap.style.removeProperty('--phone-w'); return; }
           var screenH = probe.getBoundingClientRect().height || window.innerHeight;
-          var headerH = document.querySelector('.site-header').getBoundingClientRect().height;
+          var headerH = 0; // the header slides away when scrolling down on phones
           var textTop = document.querySelector('.coach-panels').getBoundingClientRect().top;
           var phoneTop = wrap.getBoundingClientRect().top;
           var room = screenH - headerH - (phoneTop - textTop) - 16;
-          var w = Math.max(150, Math.min(250, wrap.clientWidth * 0.64, room * 500 / 1087));
+          var w = Math.max(150, Math.min(300, wrap.clientWidth * 0.74, room * 500 / 1087));
           wrap.style.setProperty('--phone-w', Math.floor(w) + 'px');
         }
         fitPhone();
@@ -376,5 +376,6 @@
       </ul>
     </div>
   </footer>
+  <script src="js/header.js?v=20261227" defer></script>
 </body>
 </html>

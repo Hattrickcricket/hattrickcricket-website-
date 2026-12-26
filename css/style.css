@@ -898,3 +898,7 @@ html, body { overflow-x: clip; }
   .req-table th, .req-table td { overflow-wrap: anywhere; }
 }
 @media (max-width: 899px) { .coach-phones .phone-stack { width: var(--phone-w, min(250px, 64%)); } }
+/* Phones and tablets: header slides away while scrolling down */
+.site-header { transition: transform .25s ease; }
+@media (max-width: 899px) { .site-header.is-hidden { transform: translateY(-100%); } }
+@media (prefers-reduced-motion: reduce) { .site-header { transition: none; } }
