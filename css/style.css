@@ -872,3 +872,28 @@ a.brand-word:hover, a.brand-word:focus-visible { text-decoration: underline; tex
 /* Coach word sits a little closer to the logo */
 .hero .coach-hero-logo .coach-word { margin-left: -.5em; }
 @media (max-width: 600px) { .hero .coach-hero-logo .coach-word { margin-left: -.55em; } }
+/* Phones: keep the hero text and the demo on screen together */
+@media (max-width: 899px) {
+  .hero .hero-grid { gap: .6rem; }
+  .hero .hero-lede { margin-bottom: 0; }
+  .coach-hero .coach-dots { margin-top: .6rem; }
+  .coach-hero .coach-progress { margin-top: .45rem; }
+  .coach-phones .phone-stack { width: min(250px, 64%); border-radius: 22px; }
+  .hero .store-badges-below { margin-top: .4rem; }
+}
+/* Phones: smaller hero text so it sits with the demo */
+@media (max-width: 600px) { .hero .hero-lede { font-size: 1rem; line-height: 1.55; } }
+/* Phones: header scales with the screen, not the phone's text-size setting, so nothing spills off the side */
+@media (max-width: 600px) {
+  .site-header .brand, .site-header .brand-coach { font-size: min(4.7vw, 1.3rem); }
+  .site-header .brand img { width: min(7vw, 30px); height: min(7vw, 30px); }
+  .site-header .brands > a { padding: .3em .45em; }
+  .site-header .brand-coach { padding-left: .45em; }
+  .site-header .brands { gap: min(1.2vw, .4rem); }
+}
+html, body { overflow-x: clip; }
+@media (max-width: 600px) {
+  .hero .coach-hero-logo .coach-word { font-size: min(9vw, 2.3rem); }
+  .req-table { table-layout: fixed; width: 100%; }
+  .req-table th, .req-table td { overflow-wrap: anywhere; }
+}
