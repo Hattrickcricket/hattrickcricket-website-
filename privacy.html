@@ -31,20 +31,22 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,600;0,700;0,800;0,900;1,800;1,900&amp;display=swap">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=20261226f">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="./" aria-label="Hat-trick Cricket home">
+      <div class="brands">
+        <a class="brand is-active" href="./" aria-label="Hat-trick Cricket home">
         <img src="images/logo.png" alt="" width="36" height="36">
         <span>Hat-<span>trick</span></span>
       </a>
+        <a class="brand-coach" href="coach.html" aria-label="Hat-trick Coach"><span class="bc-hat">Hat-<span>trick</span></span> <span class="bc-coach">Coach</span></a>
+      </div>
       <nav class="site-nav" aria-label="Main">
         <ul>
-          <li><a href="./">Home</a></li>
           <li><a href="./#how-it-works">How it works</a></li>
           <li><a href="support.html">Support</a></li>
         </ul>
@@ -57,21 +59,22 @@
       <div class="container">
         <span class="eyebrow">Hat-trick Cricket</span>
         <h1>Privacy Policy</h1>
-        <p>The short version: your data stays on your own devices unless you choose to share it, for example with your coach. Hat-trick has no accounts, no ads and no tracking, and we never sell your data.</p>
+        <p>The short version: your data stays on your own devices unless you choose to share it, for example with your coach. The Hat-trick app has no accounts, no ads and no tracking, and we never sell your data.</p>
       </div>
     </div>
 
     <article class="container prose">
-      <p class="meta"><strong>Effective date:</strong> 12 December 2026</p>
+      <p class="meta"><strong>Effective date:</strong> 26 December 2026</p>
 
-      <p>This policy explains what information the Hat-trick Cricket app ("Hat-trick", "the app") for smartphones and smart watches uses, where it is kept, and the choices you have. "We", "us" and "our" mean Hat-trick Cricket.</p>
+      <p>This policy covers both of our apps: <strong>Hat-trick</strong>, the bowling app for smartphones and smart watches ("Hat-trick", "the app"), and <strong>Hat-trick Coach</strong>, the coaching app for smartphones and tablets. It explains what information they use, where it is kept, and the choices you have. "We", "us" and "our" mean Hat-trick Cricket. Sections 1 to 6 are about Hat-trick; section 7 is about Hat-trick Coach; the rest applies to both.</p>
 
       <div class="callout">
         <p><strong>In a nutshell</strong></p>
         <ul>
           <li>Your data is stored on your smartphone and smart watch. On Apple devices you can also sync it to your own private iCloud account. The Android app doesn't back up to the cloud.</li>
           <li>Nothing is sent to us automatically. Data only leaves your devices if you export it or choose to join a coach's live session.</li>
-          <li>No advertising, no tracking, no analytics tools, no accounts, and we never sell data.</li>
+          <li>No advertising, no tracking, no analytics tools, and we never sell data. This is true of both apps. The Hat-trick app needs no account; Hat-trick Coach needs a Hat-trick account.</li>
+          <li>Hat-trick Coach keeps saved sessions, notes and goals on the coach's own device.</li>
           <li>Health data, such as heart rate and steps, is never used for advertising and never sold.</li>
         </ul>
       </div>
@@ -85,7 +88,8 @@
           <li><a href="#sharing">When data is shared</a></li>
           <li><a href="#healthkit">Health data</a></li>
           <li><a href="#no-tracking">No ads, tracking or accounts</a></li>
-          <li><a href="#research">Research</a></li>
+          <li><a href="#coach-app">Hat-trick Coach</a></li>
+          <li><a href="#privacy-research">Research</a></li>
           <li><a href="#delete">Deleting your data</a></li>
           <li><a href="#children">Children and young players</a></li>
           <li><a href="#security">Security</a></li>
@@ -130,7 +134,7 @@
       <h2 id="sharing">4. When data is shared</h2>
       <p>Nothing is sent to us or to any third party automatically. Data only leaves your devices when you choose to share it:</p>
       <ul>
-        <li><strong>Exporting.</strong> You can export session data (for example, as a CSV file) using your phone's share options. You decide where it goes. If you share an export with us for research, we only use it with your consent (see <a href="#research">Research</a>).</li>
+        <li><strong>Exporting.</strong> You can export session data (for example, as a CSV file) using your phone's share options. You decide where it goes. If you share an export with us for research, we only use it with your consent (see <a href="#privacy-research">Research</a>).</li>
         <li><strong>Joining a coach's live session (optional, Android app).</strong> This stays off unless you join with a code from your coach. When you join, the following is sent to the Hat-trick Coach database, which runs on Google Firebase, so your coach can see your session live:<ul><li>about you: the player name you entered, your role if you set one, your watch type, that you consented, and when you joined;</li><li>for each delivery: its number, estimated speed and effort zone, and, when available, the heart rate at that delivery, estimated landing force and whether it was a slower ball.</li></ul>Your full continuous heart-rate recording is not sent. Signing in is anonymous: no email or named account is required. This data is kept until it is deleted. Leaving a session removes your player entry, but deliveries already sent remain until deleted (see <a href="#delete">Deleting your data</a>).</li>
       </ul>
       <p>We never sell your data.</p>
@@ -147,35 +151,45 @@
       <h2 id="no-tracking">6. No ads, tracking or accounts</h2>
       <p>Hat-trick contains no advertising, no tracking, and no third-party analytics or advertising SDKs. There are no user accounts or logins. The optional coach live session feature uses an anonymous sign-in, so no email or named account is required. We don't track you across other apps or websites.</p>
 
-      <h2 id="research">7. Research</h2>
+      <h2 id="coach-app">7. Hat-trick Coach</h2>
+      <p>Hat-trick Coach is a separate app that lets a coach follow bowlers during a live session. It is in development, and we'll update this section if anything changes before it's released.</p>
+      <ul>
+        <li><strong>What a coach sees:</strong> the live session data that bowlers choose to share when they join with the coach's code (see <a href="#sharing">When data is shared</a>). Only the coach who started a session can see it, and each bowler can see only their own entries.</li>
+        <li><strong>Stored on the coach's device:</strong> sessions the coach saves with <em>End &amp; save</em>, coach's notes and session notes, goals, and any body mass or age group the coach enters for a bowler. These stay on the coach's smartphone or tablet and aren't sent to us.</li>
+        <li><strong>Imported files:</strong> a coach can import session files that a bowler has exported from Hat-trick. This only happens if the bowler shares the file with the coach.</li>
+        <li><strong>Coach accounts:</strong> to use Hat-trick Coach, a coach signs up for a Hat-trick account. We use the account details only to let the coach sign in, and we never sell them or use them for advertising. Bowlers don't need an account: when they join a live session, the Hat-trick app creates an anonymous ID in the background that isn't linked to a name or email.</li>
+        <li><strong>No ads, tracking or analytics:</strong> Hat-trick Coach contains no advertising, analytics, crash-reporting or tracking code. Its only network connection is to the live session database on Google Firebase.</li>
+      </ul>
+
+      <h2 id="privacy-research">8. Research</h2>
       <p>Hat-trick is built on research. Your data is only ever used in research if you give separate, informed consent to take part in a study approved by a university ethics committee. Using the app does not, by itself, sign you up for any research. If you take part in a study, the participant information you receive will explain what is collected, how it is used and how to withdraw.</p>
 
-      <h2 id="delete">8. Deleting your data</h2>
+      <h2 id="delete">9. Deleting your data</h2>
       <ul>
         <li><strong>In the app:</strong> delete individual sessions or players.</li>
-        <li><strong>Everything on a device:</strong> delete the Hat-trick app from your smartphone and smart watch.</li>
+        <li><strong>Everything on a device:</strong> delete the Hat-trick app from your smartphone and smart watch. Deleting Hat-trick Coach removes everything it has stored on the coach's device.</li>
         <li><strong>Coach live sessions:</strong> data sent to a coach's live session isn't deleted automatically. To have it deleted, contact us.</li>
 <li><strong>iCloud copy (Apple devices):</strong> go to <em>Settings → [your name] → iCloud → Manage Account Storage</em> (wording varies by iOS version), find Hat-trick and delete its data.</li>
         <li><strong>Apple Health:</strong> workouts saved by Hat-trick can be deleted in the Health app.</li>
       </ul>
       <p>Apart from coach live session data, we don't hold your data on our servers, so there is nothing more for us to delete. If you shared an export with us for research, contact us and we'll follow the withdrawal process for that study.</p>
 
-      <h2 id="children">9. Children and young players</h2>
-      <p>Hat-trick doesn't knowingly collect personal information from children on our own systems. App data stays on the user's devices, except for session data, including the player's name, sent when a player chooses to join a coach's live session. If you are a parent or guardian and have questions, please <a href="#contact">contact us</a>.</p>
+      <h2 id="children">10. Children and young players</h2>
+      <p>Neither app knowingly collects personal information from children on our own systems. App data stays on the user's devices, except for session data, including the player's name, sent when a player chooses to join a coach's live session. If you are a parent or guardian and have questions, please <a href="#contact">contact us</a>.</p>
 
-      <h2 id="security">10. Security</h2>
+      <h2 id="security">11. Security</h2>
       <p>Your data is protected by the security built into your smartphone, smart watch and cloud account, including your device passcode and account security. Coach live session data is sent over an encrypted connection. We recommend keeping a passcode on your devices and keeping them up to date.</p>
 
-      <h2 id="website">11. This website</h2>
+      <h2 id="website">12. This website</h2>
       <p>hattrickcricket.com doesn't use cookies, analytics or trackers. Like any website, the hosting provider (GitHub Pages) may log basic technical information, such as IP addresses, to keep the service running and secure. Web fonts are loaded from Google Fonts, which receives your IP address when you load a page. If you email us, we use your email only to reply.</p>
 
-      <h2 id="rights">12. Your rights</h2>
+      <h2 id="rights">13. Your rights</h2>
       <p>Under the New Zealand Privacy Act 2020, and similar laws where you live, you can ask to access or correct personal information we hold about you. Since app data stays on your devices, you can usually view, change or delete it yourself in the app. If you have a concern we can't resolve, you can contact the Office of the Privacy Commissioner in New Zealand (<a href="https://www.privacy.org.nz">privacy.org.nz</a>) or your local privacy regulator.</p>
 
-      <h2 id="changes">13. Changes to this policy</h2>
-      <p>We may update this policy as Hat-trick changes, for example when new features are released. We'll post the updated policy on this page and change the effective date at the top. If a change significantly affects how your data is handled, we'll also let you know in the app or in the release notes before it takes effect.</p>
+      <h2 id="changes">14. Changes to this policy</h2>
+      <p>We may update this policy as Hat-trick and Hat-trick Coach change, for example when new features are released. We'll post the updated policy on this page and change the effective date at the top. If a change significantly affects how your data is handled, we'll also let you know in the app or in the release notes before it takes effect.</p>
 
-      <h2 id="contact">14. Contact us</h2>
+      <h2 id="contact">15. Contact us</h2>
       <p>Questions about privacy? Contact us using the feedback form on our <a href="support.html#feedback">Support page</a>.</p>
     </article>
   </main>
@@ -184,7 +198,6 @@
     <div class="container footer-inner">
       <p>© 2026 Hat-trick Cricket</p>
       <ul class="footer-links">
-        <li><a href="./#how-it-works">How it works</a></li>
         <li><a href="support.html">Support</a></li>
         <li><a href="privacy.html">Privacy Policy</a></li>
       </ul>

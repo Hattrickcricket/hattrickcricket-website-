@@ -552,3 +552,314 @@ section[style*="padding-top:0"] { padding-bottom: 2.5rem; }
   #why .why-card p { margin-top: .6rem; }
   #why .why-grid { gap: 1rem; }
 }
+
+/* ===== Hat-trick Coach, Dec 22 ===== */
+.coach-teaser-wrap { padding-block: clamp(2.5rem, 5vw, 4rem) 0; }
+.coach-teaser { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem 3rem; padding: clamp(1.5rem, 3vw, 2.5rem); border-top: 4px solid var(--red); }
+.coach-teaser > div { flex: 1 1 420px; max-width: 760px; }
+.coach-teaser h2 { margin: .25rem 0 .5rem; }
+.coach-teaser p { margin: 0; color: var(--muted); font-size: 1.125rem; }
+.coach-steps { list-style: none; counter-reset: step; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.coach-steps li { counter-increment: step; position: relative; padding: 1.5rem 1.5rem 1.5rem 4.5rem; background: var(--card); border: 1px solid var(--border); border-radius: 18px; }
+.coach-steps li::before { content: counter(step); position: absolute; left: 1.4rem; top: 1.4rem; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--red); color: #fff; font-family: 'Libre Franklin', Arial, sans-serif; font-weight: 800; display: grid; place-items: center; }
+.coach-steps h3 { margin: 0 0 .35rem; font-size: 1.25rem; }
+.coach-steps p { margin: 0; color: var(--muted); }
+.coach-cta { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+@media (max-width: 430px) { .nav-long { display: none; } }
+.coach-grid .why-card { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 1rem; align-items: center; }
+.coach-grid .why-card .icon { margin-bottom: 0; }
+.coach-grid h3 { margin: 0; }
+.coach-grid .why-card p { grid-column: 1 / -1; margin-top: .85rem; }
+@media (max-width: 600px) {
+  .coach-grid .why-card { padding: 1.25rem 1.25rem 1.35rem; }
+  .coach-grid .why-card .icon { width: 42px; height: 42px; border-radius: 11px; }
+  .coach-grid .why-card .icon svg { width: 22px; height: 22px; }
+  .coach-grid h3 { font-size: 1.3rem; }
+  .coach-steps li { padding: 1.25rem 1.25rem 1.25rem 4rem; }
+  .coach-steps li::before { left: 1.1rem; top: 1.2rem; }
+}
+
+/* ===== Hat-trick Coach wordmark beside the logo ===== */
+:root { --coach-green: #22c55e; }
+@media (prefers-color-scheme: light) { :root { --coach-green: #15a34a; } }
+.brands { display: flex; align-items: center; gap: .9rem; min-width: 0; }
+.brand-coach {
+  display: inline-flex; align-items: baseline; gap: .3em; padding-left: .9rem;
+  border-left: 2px solid var(--border); text-decoration: none; color: var(--text);
+  font-family: var(--font-heading); font-weight: 900; font-style: italic;
+  font-size: 1.05rem; letter-spacing: .02em; text-transform: uppercase; white-space: nowrap;
+  transition: transform .15s ease;
+}
+.brand-coach .bc-hat span { color: var(--red); }
+.brand-coach .bc-coach { color: var(--coach-green); font-size: .82em; }
+.brand-coach:hover { transform: translateY(-1px); }
+.brand-coach:hover .bc-coach { text-decoration: underline; text-underline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .brand-coach { transition: none; } .brand-coach:hover { transform: none; } }
+@media (max-width: 420px) {
+  .brands { gap: .6rem; }
+  .brand-coach { font-size: .9rem; padding-left: .6rem; }
+}
+.site-nav a { white-space: nowrap; }
+@media (min-width: 601px) and (max-width: 959px) {
+  .header-inner { flex-wrap: wrap; padding-block: .5rem; gap: .35rem; }
+  .site-nav { width: 100%; }
+}
+@media (max-width: 359px) {
+  .brand { font-size: 1rem; } .brand img { width: 26px; height: 26px; }
+  .brands { gap: .5rem; } .brand-coach { font-size: .8rem; padding-left: .5rem; }
+  .site-nav a { padding: .4rem .45rem; font-size: .82rem; }
+}
+/* Coach wordmark: HAT-TRICK same size as the main logo, COACH a bit smaller */
+.brand-coach { font-size: 1.3rem; }
+.brand-coach .bc-coach { font-size: .8em; }
+@media (max-width: 420px) { .brand-coach { font-size: 1.1rem; } }
+@media (max-width: 359px) { .brand-coach { font-size: 1rem; } }
+.brand { white-space: nowrap; }
+@media (max-width: 359px) { .brand, .brand-coach { font-size: .92rem; } .brand img { width: 24px; height: 24px; } .brands { gap: .45rem; } .brand-coach { padding-left: .45rem; } }
+/* Coach teaser: same format as the other sections, with the Coach logo */
+.coach-teaser-wrap { padding-block: clamp(4rem, 7vw, 6rem); border-bottom: 1px solid var(--border); }
+.coach-teaser { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.coach-teaser .section-head { margin-bottom: 1.75rem; }
+.coach-lockup { display: flex; flex-wrap: wrap; align-items: center; gap: .2em .35em; margin: .35rem 0 1rem;
+  font-family: var(--font-heading); font-weight: 900; font-style: italic; text-transform: uppercase; letter-spacing: .02em; }
+.coach-lockup img { width: 1.35em; height: 1.35em; border-radius: 22%; margin-right: .15em; }
+.coach-lockup .bc-hat span { color: var(--red); }
+.coach-lockup .bc-coach { color: var(--coach-green); font-size: .8em; }
+#research { padding-top: clamp(4rem, 7vw, 6rem); }
+/* Coach teaser: tighter logo spacing, tighter COACH letters, faded gradient background */
+.coach-teaser-wrap {
+  background:
+    radial-gradient(60rem 30rem at 85% 10%, color-mix(in srgb, var(--red) 24%, transparent), transparent 60%),
+    radial-gradient(40rem 25rem at -10% 90%, color-mix(in srgb, var(--coach-green) 14%, transparent), transparent 60%);
+}
+.coach-lockup { gap: .2em .3em; letter-spacing: 0; }
+.coach-lockup img { margin-right: 0; }
+.coach-lockup .bc-coach, .brand-coach .bc-coach { letter-spacing: -.01em; }
+.coach-lockup { gap: .2em .15em; }
+.coach-lockup .bc-coach { margin-left: .2em; }
+/* Coach page title: black, red and green like the wordmark */
+.coach-title .t-red { color: var(--red); }
+.coach-title .t-green { color: var(--coach-green); }
+/* Coach page content, Dec 22 */
+.coach-status { margin-top: 1rem; display: inline-block; padding: .6rem 1rem; border-radius: 12px; font-size: 1rem !important;
+  background: color-mix(in srgb, var(--coach-green) 12%, transparent); border: 1px solid color-mix(in srgb, var(--coach-green) 45%, transparent); color: var(--text) !important; }
+.coach-status strong { color: var(--coach-green); }
+.coach-more { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.coach-more li { padding: 1.4rem 1.5rem; background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--red); border-radius: 16px; }
+.coach-more h3 { margin: 0 0 .35rem; font-size: 1.2rem; }
+.coach-more p { margin: 0; color: var(--muted); }
+@media (min-width: 960px) { .coach-more { grid-template-columns: repeat(3, 1fr); } }
+/* Coach page: same layout as the main page */
+.coach-hero-name { margin: -.5rem 0 .75rem; font-family: var(--font-heading); font-weight: 900; font-style: italic; text-transform: uppercase; font-size: clamp(1.5rem, 3.4vw, 2.2rem); line-height: 1.1; }
+.coach-hero-name .t-red { color: var(--red); }
+.coach-hero-name .t-green { color: var(--coach-green); font-size: .8em; }
+.hero-shots img.phone { width: min(300px, 46%); border-radius: 28px; }
+.hero .coach-status { margin-top: 1.25rem; }
+#bowlers { border-top: 1px solid var(--border); }
+
+/* ===== Selected product in the header: Hat-trick or Hat-trick Coach ===== */
+.brands { gap: .4rem; }
+.brands > a { padding: .35rem .65rem; border-radius: 12px; transition: background-color .15s ease, opacity .15s ease; }
+.brand-coach { border-left: 0; padding-left: .65rem; }
+.brands > a:not(.is-active) { opacity: .5; }
+.brands > a:not(.is-active):hover, .brands > a:not(.is-active):focus-visible { opacity: 1; }
+.brand.is-active { background: color-mix(in srgb, var(--red) 12%, transparent); box-shadow: inset 0 -3px 0 var(--red); }
+.brand-coach.is-active { background: color-mix(in srgb, var(--coach-green) 14%, transparent); box-shadow: inset 0 -3px 0 var(--coach-green); }
+.brand-coach:hover { transform: none; }
+@media (max-width: 420px) { .brands { gap: .25rem; } .brands > a { padding: .3rem .45rem; } .brand-coach { padding-left: .45rem; } }
+@media (max-width: 359px) { .brands > a { padding: .25rem .3rem; } .brand-coach { padding-left: .3rem; } }
+.req-table .req-group { padding-top: 1rem; font-family: var(--font-heading); font-weight: 800; color: var(--red); text-align: left; }
+/* Coach page hero: COACH beside the logo */
+.coach-hero-logo { display: flex; align-items: center; gap: clamp(.75rem, 2vw, 1.5rem); }
+.coach-hero-logo img { width: clamp(170px, 30vw, 300px); }
+.coach-word { font-family: var(--font-heading); font-weight: 900; font-style: italic; text-transform: uppercase;
+  color: var(--coach-green); font-size: clamp(2.6rem, 7vw, 5rem); line-height: 1; letter-spacing: -.01em; }
+@media (max-width: 899px) { .coach-hero-logo { justify-content: center; } }
+@media (max-width: 600px) {
+  .coach-hero-logo ~ .tagline-big { white-space: normal; font-size: clamp(1.6rem, 8vw, 2.2rem); }
+  .coach-hero-logo img { width: clamp(120px, 38vw, 170px); }
+  .coach-word { font-size: clamp(2.2rem, 11vw, 3rem); }
+}
+/* COACH smaller and closer to the logo */
+.coach-hero-logo { gap: .35rem; }
+.coach-word { font-size: clamp(2rem, 4.2vw, 3.3rem); }
+@media (max-width: 600px) { .coach-hero-logo { gap: .25rem; } .coach-word { font-size: clamp(1.7rem, 8vw, 2.3rem); } }
+.coach-hero-logo img { margin: 0; }
+.coach-word { margin-left: -.1em; }
+/* Coach hero: one phone, tagline on one line, COACH tighter to the logo */
+.hero-shots.single img.phone { width: min(320px, 70%); }
+.coach-hero-logo ~ .tagline-big { white-space: nowrap; }
+.coach-word { margin-left: -.2em; }
+@media (max-width: 600px) {
+  .coach-hero-logo ~ .tagline-big { white-space: nowrap; font-size: min(5.6vw, 2.2rem); }
+}
+@media (min-width: 601px) and (max-width: 899px) { .coach-hero-logo ~ .tagline-big { font-size: min(4.6vw, 2.5rem); } }
+@media (min-width: 900px) { .coach-hero-logo ~ .tagline-big { font-size: min(2.75vw, 2.5rem); } }
+/* Coach hero: logo and tagline exactly the same size as the main Hat-trick page */
+.hero .coach-hero-logo img { width: clamp(220px, 40vw, 340px); }
+.hero .coach-hero-logo ~ .tagline-big { font-size: clamp(1.9rem, 4.5vw, 2.5rem); white-space: normal; }
+@media (min-width: 900px) { .coach-hero .hero-grid { grid-template-columns: 1.35fr .65fr; } }
+@media (min-width: 1200px) { .hero .coach-hero-logo ~ .tagline-big { white-space: nowrap; } }
+@media (max-width: 600px) { .hero .coach-hero-logo ~ .tagline-big { font-size: min(6.9vw, 2.5rem); } }
+/* Coach hero: green LIVE, bigger phone */
+.tagline-big .t-green { color: var(--coach-green); }
+@media (min-width: 900px) { .coach-hero .hero-grid { grid-template-columns: 1.25fr .75fr; } }
+.coach-hero .hero-shots.single img.phone { width: min(400px, 90%); }
+@media (max-width: 899px) { .coach-hero .hero-shots.single img.phone { width: min(340px, 80%); } }
+/* Coach hero: never overflow; tagline sized to its column; second line */
+.coach-hero .hero-grid > * { min-width: 0; }
+.coach-hero-copy { container-type: inline-size; }
+@media (min-width: 900px) {
+  .hero .coach-hero-copy .coach-hero-logo ~ .tagline-big { white-space: nowrap; font-size: min(2.5rem, 5.6cqi); }
+}
+.tagline-sub { margin: .35rem 0 1rem; font-family: var(--font-heading); font-weight: 900; font-style: italic; text-transform: uppercase;
+  font-size: clamp(1.15rem, 2.6vw, 1.6rem); line-height: 1.15; color: var(--text); }
+@media (min-width: 900px) { .coach-hero-copy .tagline-sub { white-space: nowrap; font-size: min(1.6rem, 3.6cqi); } }
+.tagline-sub .t-green { color: var(--coach-green); }
+/* Coach page: second feature block below the hero (phone left, text right) */
+.coach-hero-2 { border-top: 1px solid var(--border);
+  background: radial-gradient(60rem 30rem at 10% 20%, color-mix(in srgb, var(--coach-green) 14%, transparent), transparent 60%),
+              radial-gradient(40rem 25rem at 100% 90%, color-mix(in srgb, var(--red) 12%, transparent), transparent 60%); }
+@media (min-width: 900px) { .coach-hero-2 .hero-grid { grid-template-columns: .75fr 1.25fr; } }
+@media (max-width: 899px) { .coach-hero-2 .hero-grid > .hero-shots { order: 2; } }
+.coach-hero-2 .tagline-big { margin: 0 0 1rem; font-size: clamp(1.9rem, 4.5vw, 2.5rem); }
+@media (min-width: 900px) { .coach-hero-2 .coach-hero-copy .tagline-big { white-space: nowrap; font-size: min(2.5rem, 4.3cqi); } }
+@media (min-width: 900px) { .coach-hero-2 .coach-hero-copy .tagline-big { white-space: normal; font-size: clamp(1.9rem, 4.5vw, 2.5rem); } }
+.coach-hero-2 .tagline-big .t-green { display: block; }
+@media (max-width: 600px) { .coach-hero-2 .tagline-big { font-size: min(6.6vw, 2.5rem); } }
+/* Coach hero toggle: Live / All year */
+.coach-toggle { display: inline-flex; gap: 4px; padding: 4px; margin: .25rem 0 1.1rem; border-radius: 999px;
+  background: color-mix(in srgb, var(--text) 7%, transparent); border: 1px solid var(--border); }
+.coach-toggle button { appearance: none; border: 0; cursor: pointer; padding: .5rem 1.1rem; border-radius: 999px; background: transparent;
+  color: var(--text); font: 700 1rem/1 var(--font-heading); letter-spacing: .01em; transition: background-color .2s ease, color .2s ease; }
+.coach-toggle button[aria-selected="true"] { background: var(--coach-green); color: #fff; }
+.coach-toggle button:focus-visible { outline: 3px solid var(--coach-green); outline-offset: 2px; }
+.coach-panels { display: grid; }
+.coach-panels > .coach-panel { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity .35s ease, visibility .35s; }
+.coach-panels > .coach-panel.is-on { opacity: 1; visibility: visible; }
+.coach-panels > .coach-panel[hidden] { display: block; }
+.tagline-two .t-green { display: block; }
+@media (min-width: 900px) { .hero .coach-hero-copy .tagline-two { white-space: normal; font-size: min(2.5rem, 7.4cqi); } }
+@media (max-width: 600px) { .hero .coach-hero-copy .tagline-two { font-size: min(6.6vw, 2.5rem); } }
+.coach-phones { display: grid; }
+.coach-phones > img { grid-area: 1 / 1; justify-self: center; opacity: 0; transition: opacity .35s ease; }
+.coach-phones > img.is-on { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .coach-panels > .coach-panel, .coach-phones > img { transition: none; } }
+/* Toggle panels: same sizing as before, now that the taglines sit inside the panels */
+.coach-panels, .coach-panels > .coach-panel { min-width: 0; }
+.hero .coach-panels .tagline-big { font-size: clamp(1.9rem, 4.5vw, 2.5rem); white-space: normal; }
+@media (min-width: 900px) {
+  .hero .coach-panels .tagline-big:not(.tagline-two) { white-space: nowrap; font-size: min(2.5rem, 5.6cqi); }
+  .hero .coach-panels .tagline-two { font-size: min(2.5rem, 7.4cqi); }
+}
+@media (max-width: 600px) { .hero .coach-panels .tagline-big { font-size: min(6.6vw, 2.5rem); } }
+/* Coach hero: dots + progress bar like the main page's demo */
+.coach-dots { display: flex; gap: .55rem; margin: 1.1rem 0 0; }
+.coach-dots button { appearance: none; border: 0; padding: 0; cursor: pointer; width: 12px; height: 12px; border-radius: 50%;
+  background: var(--muted); opacity: .35; transition: opacity .3s, background-color .3s; }
+.coach-dots button.on { background: var(--red); opacity: 1; }
+.coach-dots button:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+.coach-progress { width: min(320px, 60%); height: 4px; margin: .8rem 0 0; border-radius: 4px; background: #8884; overflow: hidden; }
+.coach-progress i { display: block; height: 100%; width: 0; background: var(--red); }
+.coach-progress.is-stopped { visibility: hidden; }
+.coach-hero .coach-dots ~ .hero-actions { margin-top: 1.5rem; }
+/* Second panel heading is now one short line */
+.hero .coach-panels .tagline-two .t-green { display: inline; }
+@media (min-width: 900px) { .hero .coach-panels .tagline-two { white-space: nowrap; font-size: min(2.5rem, 5.6cqi); } }
+/* Coach Why: two cards */
+@media (min-width: 700px) { .why-grid.why-two { grid-template-columns: repeat(2, 1fr); } }
+#why .why-card, .coach-grid .why-card { align-content: start; }
+/* Coach Why: Issue 1 / Issue 2, each problem then solution */
+.why-issue { margin-top: 2.5rem; }
+.why-issue + .why-issue { margin-top: 3.5rem; padding-top: 3rem; border-top: 1px solid var(--border); }
+.why-problem { max-width: 820px; }
+.issue-label { display: inline-block; margin-bottom: .6rem; padding: .3rem .75rem; border-radius: 999px; background: var(--red); color: #fff;
+  font: 800 .8rem/1 var(--font-heading); letter-spacing: .1em; text-transform: uppercase; }
+.why-problem h3 { margin: 0 0 .6rem; font-size: clamp(1.5rem, 2.6vw, 2rem); }
+.why-problem p { margin: 0; color: var(--muted); font-size: 1.125rem; line-height: 1.65; }
+.why-issue .why-lead { margin-top: 1.75rem; }
+/* Coach Why: two issues side by side, problem then solution */
+.issue-grid { display: grid; gap: 1.25rem; margin-top: 2rem; }
+@media (min-width: 900px) { .issue-grid { grid-template-columns: 1fr 1fr; } }
+.issue-col { padding: clamp(1.4rem, 2.5vw, 2rem); border-top: 4px solid var(--red); display: flex; flex-direction: column; }
+.issue-col h3 { margin: .1rem 0 .6rem; font-size: clamp(1.35rem, 2.2vw, 1.7rem); line-height: 1.2; }
+.issue-col .issue-label { align-self: flex-start; }
+.issue-text { margin: 0; color: var(--muted); line-height: 1.65; }
+.issue-solves { margin: 1.4rem 0 .8rem; padding-top: 1.1rem; border-top: 1px solid var(--border);
+  font: 800 .8rem/1 var(--font-heading); letter-spacing: .1em; text-transform: uppercase; color: var(--coach-green); }
+.issue-sols { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
+.issue-sols li { display: flex; gap: .85rem; align-items: flex-start; }
+.sol-icon { flex: none; width: 40px; height: 40px; border-radius: 11px; background: var(--red); color: #fff; display: grid; place-items: center; }
+.sol-icon svg { width: 21px; height: 21px; }
+.issue-sols strong { display: block; font-family: var(--font-heading); font-size: 1.1rem; margin-bottom: .15rem; }
+.issue-sols p { margin: 0; color: var(--muted); font-size: 1rem; line-height: 1.55; }
+.issue-col .issue-text { margin: 0 0 0; }
+.issue-col p.issue-solves { margin: 1.5rem 0 1rem; padding-top: 1.25rem; border-top: 1px solid var(--border); color: var(--coach-green);
+  font: 800 .8rem/1 var(--font-heading); letter-spacing: .1em; text-transform: uppercase; }
+.issue-col ul.issue-sols { list-style: none; margin: 0; padding: 0; }
+.issue-col ul.issue-sols li { margin: 0; padding: 0; }
+.issue-col ul.issue-sols li::before { content: none; }
+/* Line up the two issue cards: label, heading, text, "solves" line and solutions share rows */
+@media (min-width: 900px) {
+  .issue-grid { grid-template-rows: auto auto 1fr auto auto; column-gap: 1.25rem; row-gap: 0; }
+  .issue-col { display: grid; grid-row: span 5; grid-template-rows: subgrid; align-content: start; }
+  .issue-col .issue-label { justify-self: start; align-self: start; }
+}
+@media (min-width: 900px) {
+  .issue-grid { grid-template-rows: auto auto 1fr auto auto auto; }
+  .issue-col { grid-row: span 6; }
+  .issue-col ul.issue-sols { display: contents; }
+  .issue-col ul.issue-sols li + li { margin-top: .9rem; }
+}
+.section-head p.why-sub-green { color: var(--coach-green); font-weight: 600; }
+.section-head p.why-sub-green { font-size: clamp(1.3rem, 2.2vw, 1.65rem); line-height: 1.35; font-weight: 700; }
+/* Three hero panels: same heading size for all, sized to fit the longest on one line */
+@media (min-width: 900px) { .hero .coach-panels .tagline-big, .hero .coach-panels .tagline-big:not(.tagline-two) { white-space: nowrap; font-size: min(2.5rem, 5.1cqi); } }
+/* Longer hero heading: same size, allowed onto two lines */
+.hero .coach-panels .tagline-big.tagline-wrap { white-space: normal; }
+@media (min-width: 900px) { .hero .coach-panels .tagline-big.tagline-wrap { white-space: normal; } }
+/* Two-line heading: keep "Set goals, monitor performance," together on line 1 */
+@media (min-width: 900px) {
+  .hero .coach-panels .tagline-big.tagline-wrap .tl-line { display: block; white-space: nowrap; }
+  .hero .coach-panels .tagline-big.tagline-wrap { font-size: min(2.5rem, 4.55cqi); }
+}
+/* Keep every solution description on one line on mid-width screens */
+@media (min-width: 900px) and (max-width: 1179px) { .issue-col ul.issue-sols p { font-size: .9rem; } }
+/* Inline Hat-trick wordmark link (bold italic, black + red) */
+a.brand-word { color: var(--text); text-decoration: none; font-family: var(--font-heading); font-weight: 900; font-style: italic; text-transform: uppercase; letter-spacing: .02em; white-space: nowrap; }
+a.brand-word span { color: var(--red); }
+a.brand-word:hover, a.brand-word:focus-visible { text-decoration: underline; text-decoration-color: var(--red); text-underline-offset: 3px; }
+/* Coach hero: each part is a phone that plays its screens like a short live clip */
+.coach-phones { display: grid; justify-items: center; }
+.coach-phones .phone-stack { grid-area: 1 / 1; position: relative; width: min(400px, 90%); aspect-ratio: 500 / 1087;
+  border-radius: 28px; overflow: hidden; background: #000; border: 1px solid var(--border); box-shadow: var(--shadow);
+  opacity: 0; transition: opacity .35s ease; }
+.coach-phones .phone-stack.is-on { opacity: 1; }
+.coach-phones .phone-stack .frame { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity .28s ease; }
+.coach-phones .phone-stack .frame.on { opacity: 1; }
+.coach-phones .phone-stack.ping { animation: coach-ping 1.1s ease-out; }
+@keyframes coach-ping { 0% { box-shadow: var(--shadow), 0 0 0 0 rgba(230,31,41,.6); } 45% { box-shadow: var(--shadow), 0 0 0 10px rgba(230,31,41,.25); } 100% { box-shadow: var(--shadow), 0 0 0 20px rgba(230,31,41,0); } }
+@media (max-width: 899px) { .coach-phones .phone-stack { width: min(340px, 80%); } }
+@media (prefers-reduced-motion: reduce) { .coach-phones .phone-stack, .coach-phones .phone-stack .frame { transition: none; } .coach-phones .phone-stack.ping { animation: none; } }
+/* Coach hero part 1: finger taps and scrolls so the phone looks like it's being used */
+.coach-phones .phone-stack .gesture-tap { position: absolute; width: 15%; aspect-ratio: 1; margin: -7.5% 0 0 -7.5%; border-radius: 50%; z-index: 2; pointer-events: none;
+  background: rgba(255,255,255,.4); border: 2px solid rgba(255,255,255,.9); box-shadow: 0 0 0 6px rgba(255,255,255,.15);
+  animation: coach-tap .9s ease-out forwards; }
+@keyframes coach-tap { 0% { transform: scale(.6); opacity: 0; } 25% { transform: scale(1); opacity: 1; } 45% { transform: scale(.85); } 100% { transform: scale(1.5); opacity: 0; } }
+.coach-phones .phone-stack .gesture-swipe { position: absolute; left: 50%; top: 72%; width: 13%; aspect-ratio: 1; margin-left: -6.5%; border-radius: 50%; z-index: 2; pointer-events: none;
+  background: rgba(255,255,255,.4); border: 2px solid rgba(255,255,255,.9); animation: coach-swipe 1.1s ease-in-out forwards; }
+@keyframes coach-swipe { 0% { top: 72%; opacity: 0; } 15% { opacity: 1; } 80% { top: 34%; opacity: 1; } 100% { top: 30%; opacity: 0; } }
+/* Coach issue cards: same text sizes as the main page's Why cards */
+.issue-col .issue-text { font-size: 1.125rem; }
+.issue-col p.issue-solves { font-size: .9rem; }
+.issue-col .issue-sols strong { font-size: 1.45rem; line-height: 1.25; margin-bottom: .3rem; }
+.issue-col ul.issue-sols p { font-size: 1.125rem; }
+.issue-col .sol-icon { width: 52px; height: 52px; border-radius: 14px; }
+.issue-col .sol-icon svg { width: 26px; height: 26px; }
+@media (min-width: 900px) { .issue-col ul.issue-sols li + li { margin-top: 1.2rem; } }
+@media (min-width: 1101px) and (max-width: 1259px) { .issue-col ul.issue-sols p { font-size: 1rem; } }
+@media (min-width: 1101px) and (max-width: 1108px) { .issue-col ul.issue-sols p { font-size: .95rem; } }
+.issue-col .issue-sols strong { color: var(--text); font-weight: 800; }
+/* Coach page: bigger phones in How it works */
+#how-it-works.coach-how .feature-row .shots img.phone { width: min(330px, 47%); max-width: none; border-radius: 30px; }
+#how-it-works.coach-how .feature-row .shots img.phone:only-child { width: min(340px, 80%); }
